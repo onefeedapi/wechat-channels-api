@@ -15,6 +15,22 @@ python3 transcript.py --dry-run --url "https://weixin.qq.com/sph/EXAMPLE" --max-
 
 [Console · 控制台](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api) · [Pricing · 定价](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api)
 
+## 视频号转写还没结束怎么办 · Resume a transcript
+
+第一次提交授权视频的分享链接前，先看时长查询费和转写预算。查询时长可能单独收费。若返回 `processing`，私下保存 `data.item.job`，等 `retry_after_seconds` 指定的秒数后，仅传下面的任务凭据查询。不要再发原链接。脚本停止轮询后，后台任务仍可能完成并结算。
+
+Save the job privately. Resume with the job alone after the suggested delay. Stopping local polling does not cancel a paid task. Check the text output even if subtitles are unavailable.
+
+API 参数示例 · Example parameters for `wechat_channels.videos.transcript.get`
+
+```json
+{
+  "job": "<saved-job>"
+}
+```
+
+[操作说明 · Guide](https://onefeedapi.com/zh/apis/wechat_channels/videos/transcript/get/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme)
+
 ## WeChat Channels API · 视频号作者分布
 
 Group search results by author. 统计单页每个作者出现的次数，并保留作品编号。缺少作者编号的作品单独列出。
