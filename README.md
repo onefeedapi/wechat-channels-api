@@ -93,3 +93,9 @@ python3 report.py --live "非遗手艺" --max-price 0.02
 仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
 
 Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.
+
+**[视频号转写的字幕验收](https://onefeedapi.com/zh/apis/wechat_channels/videos/transcript/get/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=field_note)**
+
+打开 SRT 核对第一句和最后一句的时间范围。若只有 TXT，保留原文并标记缺少时间轴，不要平均分配字幕时长。
+
+Check the first and last cue against the recording before publishing subtitles.
