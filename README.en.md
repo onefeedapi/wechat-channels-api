@@ -1,0 +1,66 @@
+# Transcribe WeChat Channels videos to text and SRT
+
+[简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
+
+For an interview edit, check the first subtitle boundary at 2.5 seconds. When a live response says processing, keep the job private and poll after the suggested delay. Resubmitting the URL can create a separate charge. Use timestamps only when provided.
+
+## Try the example and check the result
+
+Run from the repository root.
+```sh
+python3 transcript.py --demo --out demo-subtitles
+```
+Keep the job private while processing. The placeholder below cannot retrieve a task. Read subtitles from ext.srt when available.
+```json
+{
+  "data": {
+    "item": {
+      "status": "processing",
+      "job": "<PRIVATE_JOB>",
+      "retry_after_seconds": 5
+    }
+  }
+}
+```
+
+```json
+{
+  "data": {
+    "item": {
+      "text": "先把咖啡豆磨成粗粉。",
+      "ext": {
+        "srt": "1\n00:00:00,000 --> 00:00:02,500\n先把咖啡豆磨成粗粉。"
+      }
+    }
+  }
+}
+```
+First record from the [input fixture](sample.json).
+```json
+{
+  "id": "0",
+  "author": {
+    "id": "a"
+  }
+}
+```
+Computed report excerpt
+```json
+{
+  "author": "a",
+  "videos": [
+    "0",
+    "1"
+  ],
+  "count": 2
+}
+```
+
+## Endpoint reference
+
+- [WeChat Channels video search](https://onefeedapi.com/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=reference_en)
+- [WeChat Channels video transcript](https://onefeedapi.com/apis/wechat_channels/videos/transcript/get/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=reference_en)
+
+Use only public data you are authorized to process. Sample records are fictional. Live calls may incur charges. Review the price and set a budget before requesting another page.
+
+[Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=guide_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=guide_en)
