@@ -1,0 +1,74 @@
+[
+  {
+    "data": {
+      "items": [
+        {
+          "id": "01",
+          "text": "这段有字幕吗？",
+          "metrics": {
+            "likes": 6,
+            "comments": 2
+          },
+          "published_at": "2026-01-01T07:00:00Z"
+        },
+        {
+          "id": "02",
+          "text": "@示例 见第二段",
+          "metrics": {
+            "likes": 6,
+            "comments": 0
+          },
+          "published_at": "2026-01-01T07:00:00Z"
+        }
+      ]
+    },
+    "page": {
+      "has_more": true,
+      "next_cursor": "sample-page-two"
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:00:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.02"
+      }
+    }
+  },
+  {
+    "data": {
+      "items": [
+        {
+          "id": "01",
+          "text": "这段有字幕吗？",
+          "metrics": {
+            "likes": 6,
+            "comments": 2
+          },
+          "published_at": "2026-01-01T07:00:00Z"
+        },
+        {
+          "id": "03",
+          "text": "时间轴在哪里？",
+          "metrics": {
+            "likes": 6,
+            "comments": null
+          },
+          "published_at": "2026-01-01T07:00:00Z"
+        }
+      ]
+    },
+    "page": {
+      "has_more": false,
+      "next_cursor": null
+    },
+    "code": "ok",
+    "meta": {
+      "fetched_at": "2026-01-01T08:01:00Z",
+      "billing": {
+        "currency": "USD",
+        "amount": "0.02"
+      }
+    }
+  }
+]

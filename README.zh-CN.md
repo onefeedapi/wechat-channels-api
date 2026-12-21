@@ -1,6 +1,14 @@
-# 微信视频号转文字 API 与带时间戳的 SRT 字幕
+# 视频号一级评论导出与视频转文字
 
 [English](README.en.md) · [OneFeedAPI](README.md)
+
+## [视频号一级评论分页导出 CSV](examples/workflow/README.zh-CN.md)
+
+要统计某条作品下有多少人追问字幕，先从作品详情复制数字编号，作为字符串填入 `video_id`。不要填分享短链。两页样例包含四条记录，第一条在第二页重复，按评论编号去重后剩三行。
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 访谈剪辑先看能否导出字幕。样例第一句结束于 2.5 秒。实时转写出现 processing 时，保留任务凭据，按返回的等待时间查询进度。不要再次提交原链接。只有文字时请勿推算时间戳。
 

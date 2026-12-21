@@ -1,6 +1,14 @@
-# Transcribe WeChat Channels videos to text and SRT
+# WeChat Channels comment export and transcription
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
+
+## [Export top-level WeChat Channels comments to CSV](examples/workflow/README.md)
+
+To review questions about captions, copy the numeric video ID from the video detail response into `video_id` as a string. A share URL is not a video ID. Two sample pages contain four records and three distinct comment IDs.
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 For an interview edit, check the first subtitle boundary at 2.5 seconds. When a live response says processing, keep the job private and poll after the suggested delay. Resubmitting the URL can create a separate charge. Use timestamps only when provided.
 

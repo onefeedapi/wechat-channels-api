@@ -1,8 +1,18 @@
-# 微信视频号转文字 API 与带时间戳的 SRT 字幕 · Transcribe WeChat Channels videos to text and SRT
+# 视频号一级评论导出与视频转文字 · WeChat Channels comment export and transcription
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_en)
+
+## [视频号一级评论分页导出 CSV](examples/workflow/README.zh-CN.md)
+
+[Export top-level WeChat Channels comments to CSV](examples/workflow/README.md) · [CSV](examples/workflow/expected.csv)
+
+离线示例，无需密钥。Run offline with Python 3.9+.
+
+```sh
+python3 examples/workflow/runner.py
+```
 
 | 中文接口文档 | API reference |
 |---|---|
