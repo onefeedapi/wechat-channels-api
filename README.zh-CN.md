@@ -2,6 +2,10 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+### [哪些视频号问题还没人回复？](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-api)
+
+在仓库根目录执行 `python3 examples/workflow/unanswered.py examples/workflow/expected.csv`。样例只输出表头。第一条问题已有两条回复，第三条缺少回复数。把第三条的最后一列填为 0 再运行，就能看到「时间轴在哪里？」。按视频和评论编号去重，问句按结尾标点或语气词粗筛，仍需人工复核。
+
 ## [视频号一级评论分页导出 CSV](examples/workflow/README.zh-CN.md)
 
 要统计某条作品下有多少人追问字幕，先从作品详情复制数字编号，作为字符串填入 `video_id`。不要填分享短链。两页样例包含四条记录，第一条在第二页重复，按评论编号去重后剩三行。

@@ -2,6 +2,14 @@
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
+### [哪些视频号问题还没人回复？](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-api)
+
+在仓库根目录执行 `python3 examples/workflow/unanswered.py examples/workflow/expected.csv`。样例只输出表头。第一条问题已有两条回复，第三条缺少回复数。把第三条的最后一列填为 0 再运行，就能看到「时间轴在哪里？」。按视频和评论编号去重，问句按结尾标点或语气词粗筛，仍需人工复核。
+
+### [Which questions have no recorded replies?](https://onefeedapi.com/apis/wechat_channels/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-api)
+
+Run `python3 examples/workflow/unanswered.py examples/workflow/expected.csv` from the repository root. Expect a header only. The first question has two replies and the third has no count. Set the last field of row 03 to zero to see the timeline question. The local filter deduplicates per video and comment ID. Review punctuation-based matches manually.
+
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_en)
 
 ## [视频号一级评论分页导出 CSV](examples/workflow/README.zh-CN.md)

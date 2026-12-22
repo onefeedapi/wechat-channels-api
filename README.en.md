@@ -2,6 +2,10 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
+### [Which questions have no recorded replies?](https://onefeedapi.com/apis/wechat_channels/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-api)
+
+Run `python3 examples/workflow/unanswered.py examples/workflow/expected.csv` from the repository root. Expect a header only. The first question has two replies and the third has no count. Set the last field of row 03 to zero to see the timeline question. The local filter deduplicates per video and comment ID. Review punctuation-based matches manually.
+
 ## [Export top-level WeChat Channels comments to CSV](examples/workflow/README.md)
 
 To review questions about captions, copy the numeric video ID from the video detail response into `video_id` as a string. A share URL is not a video ID. Two sample pages contain four records and three distinct comment IDs.
