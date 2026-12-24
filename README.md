@@ -12,6 +12,35 @@ Run `python3 examples/workflow/unanswered.py examples/workflow/expected.csv` fro
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_zh&capability=wechat_channels.videos.transcript.get) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_en&capability=wechat_channels.videos.transcript.get) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=readme_en)
 
+<!-- task-install -->
+
+## 同一个视频，转发数真的涨了吗？ · Compare two snapshots of one video
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/wechat-channels-snapshot)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-channels-snapshot
+```
+
+仅用样本。作品 A 昨天转发 18、收藏 6，今天转发 23、收藏缺失。列出可确认的变化和仍需核对的字段。
+
+Use the sample only. Video A had 18 shares and 6 saves yesterday. Today it has 23 shares and no save count. Report five additional shares and leave the change in saves unknown.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[视频号评论购买咨询分类 · wechat-channels-buying-questions](https://github.com/onefeedapi/skills/tree/main/wechat-channels-buying-questions)
+
+`npx skills add onefeedapi/skills --skill wechat-channels-buying-questions`
+
+[视频号评论答疑缺口 · channels-answer-gaps](https://github.com/onefeedapi/skills/tree/main/channels-answer-gaps)
+
+`npx skills add onefeedapi/skills --skill channels-answer-gaps`
+
+</details>
+
+<!-- /task-install -->
+
 ## [视频号一级评论分页导出 CSV](examples/workflow/README.zh-CN.md)
 
 [Export top-level WeChat Channels comments to CSV](examples/workflow/README.md) · [CSV](examples/workflow/expected.csv)
@@ -42,7 +71,7 @@ python3 transcript.py --dry-run --url "https://weixin.qq.com/sph/EXAMPLE" --max-
 
 ## 视频号转写还没结束怎么办 · Resume a transcript
 
-第一次提交授权视频的分享链接前，先看时长查询费和转写预算。查询时长可能单独收费。若返回 `processing`，私下保存 `data.item.job`，等 `retry_after_seconds` 指定的秒数后，仅传下面的任务凭据查询。不要再发原链接。脚本停止轮询后，后台任务仍可能完成并结算。
+第一次提交授权视频的分享链接前，先看时长查询费和转写预算。查时长先预留，转写成功才结算。余额不足或最终失败不收时长查询费。若返回 `processing`，私下保存 `data.item.job`，等 `retry_after_seconds` 指定的秒数后，仅传下面的任务凭据查询。不要再发原链接。脚本停止轮询后，后台任务仍可能完成并结算。
 
 Save the job privately. Resume with the job alone after the suggested delay. Stopping local polling does not cancel a paid task. Check the text output even if subtitles are unavailable.
 

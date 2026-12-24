@@ -6,6 +6,33 @@
 
 Run `python3 examples/workflow/unanswered.py examples/workflow/expected.csv` from the repository root. Expect a header only. The first question has two replies and the third has no count. Set the last field of row 03 to zero to see the timeline question. The local filter deduplicates per video and comment ID. Review punctuation-based matches manually.
 
+<!-- task-install -->
+
+## Compare two snapshots of one video
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/wechat-channels-snapshot)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-channels-snapshot
+```
+
+Use the sample only. Video A had 18 shares and 6 saves yesterday. Today it has 23 shares and no save count. Report five additional shares and leave the change in saves unknown.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[wechat-channels-buying-questions](https://github.com/onefeedapi/skills/tree/main/wechat-channels-buying-questions)
+
+`npx skills add onefeedapi/skills --skill wechat-channels-buying-questions`
+
+[channels-answer-gaps](https://github.com/onefeedapi/skills/tree/main/channels-answer-gaps)
+
+`npx skills add onefeedapi/skills --skill channels-answer-gaps`
+
+</details>
+
+<!-- /task-install -->
+
 ## [Export top-level WeChat Channels comments to CSV](examples/workflow/README.md)
 
 To review questions about captions, copy the numeric video ID from the video detail response into `video_id` as a string. A share URL is not a video ID. Two sample pages contain four records and three distinct comment IDs.

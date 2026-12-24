@@ -6,6 +6,33 @@
 
 在仓库根目录执行 `python3 examples/workflow/unanswered.py examples/workflow/expected.csv`。样例只输出表头。第一条问题已有两条回复，第三条缺少回复数。把第三条的最后一列填为 0 再运行，就能看到「时间轴在哪里？」。按视频和评论编号去重，问句按结尾标点或语气词粗筛，仍需人工复核。
 
+<!-- task-install -->
+
+## 同一个视频，转发数真的涨了吗？
+
+[查看技能说明](https://github.com/onefeedapi/skills/tree/main/wechat-channels-snapshot)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-channels-snapshot
+```
+
+仅用样本。作品 A 昨天转发 18、收藏 6，今天转发 23、收藏缺失。列出可确认的变化和仍需核对的字段。
+
+<details>
+<summary>其他任务，按需选择一条命令</summary>
+
+[视频号评论购买咨询分类](https://github.com/onefeedapi/skills/tree/main/wechat-channels-buying-questions)
+
+`npx skills add onefeedapi/skills --skill wechat-channels-buying-questions`
+
+[视频号评论答疑缺口](https://github.com/onefeedapi/skills/tree/main/channels-answer-gaps)
+
+`npx skills add onefeedapi/skills --skill channels-answer-gaps`
+
+</details>
+
+<!-- /task-install -->
+
 ## [视频号一级评论分页导出 CSV](examples/workflow/README.zh-CN.md)
 
 要统计某条作品下有多少人追问字幕，先从作品详情复制数字编号，作为字符串填入 `video_id`。不要填分享短链。两页样例包含四条记录，第一条在第二页重复，按评论编号去重后剩三行。
