@@ -152,3 +152,13 @@ Each live run creates a new request. Successful empty pages may use credits. Fai
 打开 SRT 核对第一句和最后一句的时间范围。若只有 TXT，保留原文并标记缺少时间轴，不要平均分配字幕时长。
 
 Check the first and last cue against the recording before publishing subtitles.
+
+## [视频号转文字](https://onefeedapi.com/zh/guides/wechat-channels-api-python/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=wechat-channels-transcript) · [WeChat Channels transcript](https://onefeedapi.com/guides/wechat-channels-api-python/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=wechat-channels-transcript)
+
+示例 · 一段从 59800 毫秒到 61250 毫秒，跨过一分钟。剪辑单应显示 00:59.800–01:01.250，时长 1.45 秒。
+
+Example · Convert the interval 59800–61250 ms before rounding. The clip crosses a minute boundary and lasts 1.45 seconds.
+
+[查看技能 · Review skill](https://github.com/onefeedapi/skills/tree/main/wechat-channels-transcript/SKILL.md)
+
+`npx skills add onefeedapi/skills --skill wechat-channels-transcript`
