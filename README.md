@@ -1,5 +1,9 @@
 # 视频号一级评论导出与视频转文字 · WeChat Channels comment export and transcription
 
+[Download instructions · 批量转写与评论 CSV](https://github.com/onefeedapi/onefeedapi-python/blob/main/exporters/RESEARCH.md) — start with one video ID for comments or a text file of public share links for transcripts. Preview the budget locally and resume interrupted batches without starting over.
+
+Agent workflows · `npx skills add onefeedapi/skills --skill wechat-channels-transcript` or `npx skills add onefeedapi/skills --skill wechat-channels-buying-questions`
+
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
 ### [哪些视频号问题还没人回复？](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-channels-api)
