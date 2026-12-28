@@ -103,3 +103,13 @@ python3 transcript.py --demo --out demo-subtitles
 仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=guide_zh&capability=wechat_channels.videos.transcript.get) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-api&utm_content=guide_zh)
+
+## [续查视频号逐字稿](skills/wechat-channels-transcript/SKILL.md)
+
+已有任务凭据时用它查询进度，避免再提交一次视频。 实时查询需另行配置 OneFeedAPI MCP 并确认费用。
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-channels-transcript
+```
+
+[OneFeedAPI Skills](https://github.com/onefeedapi/skills/tree/main/wechat-channels-transcript) · [MIT (wechat-channels-transcript)](skills/wechat-channels-transcript/LICENSE)

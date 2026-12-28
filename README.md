@@ -166,3 +166,15 @@ Example · Convert the interval 59800–61250 ms before rounding. The clip cross
 [查看技能 · Review skill](https://github.com/onefeedapi/skills/tree/main/wechat-channels-transcript/SKILL.md)
 
 `npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+
+## [续查视频号逐字稿 · Resume a transcript](skills/wechat-channels-transcript/SKILL.md)
+
+已有任务凭据时用它查询进度，避免再提交一次视频。 实时查询需另行配置 OneFeedAPI MCP 并确认费用。
+
+If the first response contains a job token, retain it. Poll that job after the suggested delay instead of uploading the link again. Live lookups require the OneFeedAPI MCP service and cost approval.
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-channels-transcript
+```
+
+[OneFeedAPI Skills](https://github.com/onefeedapi/skills/tree/main/wechat-channels-transcript) · [MIT (wechat-channels-transcript)](skills/wechat-channels-transcript/LICENSE)
